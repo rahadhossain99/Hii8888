@@ -1,0 +1,5 @@
+{
+  "name": "AI Text Humanizer",
+  "description": "An advanced AI tool that rewrites any text to make it sound 100% human-written, using the Gemini API. It analyzes, refines, and highlights the changes made for complete transparency.",
+  "requestFramePermissions": []
+}
